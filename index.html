@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A.W_STOR3 | Ultra Premium</title>
+
+<!-- Inline CSS for ultra-premium look -->
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+body{font-family:Arial,sans-serif;background:#0b0b0b;color:#e8e2d6;overflow-x:hidden;}
+header{position:fixed;width:100%;top:0;background:rgba(0,0,0,0.9);display:flex;justify-content:space-between;align-items:center;padding:15px 8%;border-bottom:1px solid rgba(198,169,105,0.3);z-index:1000;}
+.logo img{height:45px;}
+.hamburger{width:30px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;}
+.hamburger span{display:block;height:3px;background:#c6a969;margin:5px 0;transition:0.4s;}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.hamburger.active span:nth-child(2){opacity:0;}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(6px,-6px);}
+.side-menu{position:fixed;top:0;right:-100%;width:70%;height:100vh;background:#111;padding:100px 30px;transition:0.5s;border-left:1px solid rgba(198,169,105,0.3);}
+.side-menu a{display:block;color:#e8e2d6;text-decoration:none;margin-bottom:30px;font-size:16px;}
+.side-menu a:hover{color:#c6a969;}
+.side-menu.active{right:0;}
+.hero{height:100vh;display:flex;justify-content:center;align-items:center;text-align:center;padding:0 20px;background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75));}
+.hero h1{font-size:clamp(32px,6vw,60px);color:#c6a969;margin-bottom:20px;animation:fadeIn 1.5s ease-in-out;}
+.hero p{font-size:clamp(14px,2vw,18px);margin-bottom:35px;animation:fadeIn 2s ease-in-out;}
+.btn{display:inline-block;padding:14px 35px;border:1px solid #c6a969;color:#c6a969;text-decoration:none;transition:0.4s;font-weight:bold;}
+.btn:hover{background:#c6a969;color:#000;}
+
+/* Sections */
+section{padding:100px 8%;border-bottom:1px solid #1f1f1f;}
+.section-title{font-size:clamp(24px,4vw,36px);color:#c6a969;margin-bottom:30px;}
+.glass{background:#111;padding:35px;border:1px solid rgba(198,169,105,0.3);max-width:600px;margin:auto;}
+
+/* Footer */
+footer{text-align:center;padding:30px;background:#000;color:#777;font-size:14px;}
+
+/* Animations */
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+
+@media(max-width:768px){.side-menu{width:75%;}.glass{max-width:100%;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.jpg" alt="A.W_STOR3 Logo">
+  </div>
+  <div class="hamburger" onclick="toggleMenu(this)">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+<div class="side-menu" id="menu">
+  <a href="#home">HOME</a>
+  <a href="#collections">COLLECTIONS</a>
+  <a href="#about">ABOUT</a>
+  <a href="#contact">CONTACT</a>
+</div>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Luxury Redefined</h1>
+    <p>Premium Wall Frames • Prestige Living</p>
+    <a href="https://wa.me/916395852398" class="btn">ORDER NOW</a>
+  </div>
+</section>
+
+<section id="collections">
+  <h2 class="section-title">Our Collections</h2>
+  <div class="glass">
+    Automotive Luxury • Calm Minimal • Bold Typography
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Us</h2>
+  <div class="glass">
+    A.W_STOR3 represents refined luxury and premium interior aesthetics.<br>
+    Crafted for elegance. Designed for statement living.
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <div class="glass">
+    Instagram: @a.w_stor3 <br>
+    Email: awstore6395@gmail.com <br>
+    WhatsApp: +91 6395852398
+  </div>
+</section>
+
+<footer>
+  © 2026 A.W_STOR3 | Ultra Premium Brand
+</footer>
+
+<script>
+function toggleMenu(x){
+  x.classList.toggle("active");
+  document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
